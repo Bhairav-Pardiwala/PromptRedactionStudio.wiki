@@ -22,6 +22,7 @@ and nothing you paste leaves the box.
 | Were given a URL and a desktop app by your IT team | **[Using the Desktop App](Using-the-Desktop-App)** |
 | Want to know what it finds, and what it misses | **[What Gets Detected](What-Gets-Detected)** |
 | Want to change how values are replaced | **[Redaction Options](Redaction-Options)** |
+| Have to deploy this to a team | **[For IT Administrators](For-IT-Administrators)** |
 
 ## The two questions everyone asks
 

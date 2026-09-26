@@ -12,6 +12,9 @@
 - [Redaction Options](Redaction-Options)
 - [Privacy and Data Handling](Privacy-and-Data-Handling)
 
+**Deploying it**
+- [For IT Administrators](For-IT-Administrators)
+
 **Help**
 - [Troubleshooting](Troubleshooting)
 - [FAQ](FAQ)

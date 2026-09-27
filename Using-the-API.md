@@ -9,8 +9,9 @@ API key is set, interactive documentation for every route is at
 <http://127.0.0.1:8000/docs>, where you can try calls in the browser.
 
 > **Documents and batches are new.** The `/api/documents/…` routes, batches, suggestions and
-> un-redacting described below arrive with the release that adds document redaction. Text
-> redaction (`/api/redact`, `/api/restore`) works in every version.
+> un-redacting described below are on `main` and ship in the next release after 1.1.0.
+> Release 1.1.0 and its Docker image do not have them. Text redaction (`/api/redact`,
+> `/api/restore`) works in every version.
 
 ## Before you start
 

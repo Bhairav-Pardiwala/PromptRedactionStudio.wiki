@@ -9,7 +9,7 @@ API key is set, interactive documentation for every route is at
 <http://127.0.0.1:8000/docs>, where you can try calls in the browser.
 
 > **Documents and batches** — the `/api/documents/…` routes, batches, suggestions and
-> un-redacting described below — were added in version 1.2.0.
+> un-redacting described below — were added in version 1.3.0.
 
 ## Before you start
 

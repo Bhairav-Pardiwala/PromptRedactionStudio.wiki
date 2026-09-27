@@ -20,6 +20,7 @@ and nothing you paste leaves the box.
 | Just want to get it running | **[Installing](Installing)** |
 | Have it open in a browser | **[Using the Web App](Using-the-Web-App)** |
 | Were given a URL and a desktop app by your IT team | **[Using the Desktop App](Using-the-Desktop-App)** |
+| Want to redact text or files from a script or your own app | **[Using the API](Using-the-API)** |
 | Want to know what it finds, and what it misses | **[What Gets Detected](What-Gets-Detected)** |
 | Want to change how values are replaced | **[Redaction Options](Redaction-Options)** |
 | Have to deploy this to a team | **[For IT Administrators](For-IT-Administrators)** |

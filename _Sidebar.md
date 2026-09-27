@@ -6,6 +6,7 @@
 - [Installing](Installing)
 - [Using the Web App](Using-the-Web-App)
 - [Using the Desktop App](Using-the-Desktop-App)
+- [Using the API](Using-the-API)
 
 **Understanding it**
 - [What Gets Detected](What-Gets-Detected)
